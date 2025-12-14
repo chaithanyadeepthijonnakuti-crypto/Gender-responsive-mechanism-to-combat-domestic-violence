@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SafeHaven</title>
+    <link rel="stylesheet" href="login-style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;700&family=Open+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+</head>
+<body class="login-page">
+    <!-- Quick Exit Button -->
+    <button id="quickExit" class="quick-exit-btn" title="Quick Exit - This will redirect to a neutral website">
+        <i class="fas fa-door-open"></i> Quick Exit
+    </button>
+    
+    <!-- Login Container -->
+    <div class="login-container">
+        <!-- Back to Home Button -->
+        <a href="index.html" class="back-home">
+            <i class="fas fa-arrow-left"></i> Back to Home
+        </a>
+        
+        <!-- Login Box -->
+        <div class="login-box">
+            <!-- Logo -->
+            <div class="login-logo">
+                <div class="logo-icon">🛡️</div>
+                <h1>Safe<span>Haven</span></h1>
+                <p class="login-subtitle">Secure Login Portal</p>
+            </div>
+            
+            <!-- User Role Selection -->
+            <div class="role-selection">
+                <h2>Select Your Role</h2>
+                <div class="role-buttons">
+                    <button class="role-btn active" data-role="victim">
+                        <i class="fas fa-user-shield"></i>
+                        <span>Victim/Survivor</span>
+                    </button>
+                    <button class="role-btn" data-role="counsellor">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Counsellor</span>
+                    </button>
+                    <button class="role-btn" data-role="legal">
+                        <i class="fas fa-gavel"></i>
+                        <span>Legal Advisor</span>
+                    </button>
+                    <button class="role-btn" data-role="admin">
+                        <i class="fas fa-user-cog"></i>
+                        <span>Administrator</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Login Form -->
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="username">
+                        <i class="fas fa-user"></i> Username or Email
+                    </label>
+                    <input type="text" id="username" name="username" required placeholder="Enter your username or email">
+                    <div class="input-focus-line"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">
+                        <i class="fas fa-lock"></i> Password
+                    </label>
+                    <div class="password-input">
+                        <input type="password" id="password" name="password" required placeholder="Enter your password">
+                        <button type="button" class="toggle-password" id="togglePassword">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="input-focus-line"></div>
+                </div>
+                
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                
+                <button type="submit" class="login-submit-btn">
+                    <i class="fas fa-sign-in-alt"></i> Login to SafeHaven
+                </button>
+                
+                <div class="login-info">
+                    <p><i class="fas fa-info-circle"></i> Your login is secure and encrypted. For your safety, we recommend not saving passwords on shared devices.</p>
+                </div>
+            </form>
+            
+            <!-- Demo Credentials -->
+            <div class="demo-credentials">
+                <h3><i class="fas fa-key"></i> Demo Credentials</h3>
+                <div class="credentials-grid">
+                    <div class="credential-card">
+                        <h4>Victim/Survivor</h4>
+                        <p>Username: <code>user_safe123</code></p>
+                        <p>Password: <code>demo1234</code></p>
+                    </div>
+                    <div class="credential-card">
+                        <h4>Counsellor</h4>
+                        <p>Username: <code>counsellor_pro</code></p>
+                        <p>Password: <code>demo1234</code></p>
+                    </div>
+                    <div class="credential-card">
+                        <h4>Legal Advisor</h4>
+                        <p>Username: <code>legal_advisor1</code></p>
+                        <p>Password: <code>demo1234</code></p>
+                    </div>
+                    <div class="credential-card">
+                        <h4>Administrator</h4>
+                        <p>Username: <code>admin_safe</code></p>
+                        <p>Password: <code>demo1234</code></p>
+                    </div>
+                </div>
+                <p class="demo-note"><i class="fas fa-exclamation-triangle"></i> These are demo credentials for testing purposes only.</p>
+            </div>
+        </div>
+        
+        <!-- Safety Notice -->
+        <div class="safety-notice">
+            <h3><i class="fas fa-shield-alt"></i> Safety First</h3>
+            <p>If you suspect your device is being monitored, use a safer device or a public computer. Consider using private/incognito browsing mode.</p>
+            <button id="incognitoTip" class="safety-tip-btn">
+                <i class="fas fa-user-secret"></i> Open in Incognito Mode
+            </button>
+        </div>
+    </div>
+    
+    <!-- Footer for login page -->
+    <footer class="login-footer">
+        <p>&copy; 2025 SafeHaven - Domestic Violence Support Platform. All rights reserved.</p>
+        <p class="confidential">This login portal uses encryption to protect your data. For immediate danger, call 911 or your local emergency number.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+    <script>
+        // Login page specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            // Role selection
+            const roleButtons = document.querySelectorAll('.role-btn');
+            roleButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    roleButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Update form placeholder based on role
+                    const role = this.getAttribute('data-role');
+                    const usernameInput = document.getElementById('username');
+                    
+                    if (role === 'victim') {
+                        usernameInput.placeholder = "Enter your secure access code or email";
+                    } else if (role === 'counsellor') {
+                        usernameInput.placeholder = "Enter your professional ID or email";
+                    } else if (role === 'legal') {
+                        usernameInput.placeholder = "Enter your legal advisor ID or email";
+                    } else {
+                        usernameInput.placeholder = "Enter your administrator username";
+                    }
+                });
+            });
+            
+            // Toggle password visibility
+            const togglePassword = document.getElementById('togglePassword');
+            const passwordInput = document.getElementById('password');
+            
+            if (togglePassword) {
+                togglePassword.addEventListener('click', function() {
+                    const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+                    passwordInput.setAttribute('type', type);
+                    
+                    // Toggle eye icon
+                    const icon = this.querySelector('i');
+                    if (type === 'password') {
+                        icon.classList.remove('fa-eye-slash');
+                        icon.classList.add('fa-eye');
+                    } else {
+                        icon.classList.remove('fa-eye');
+                        icon.classList.add('fa-eye-slash');
+                    }
+                });
+            }
+            
+            // Form submission
+            const loginForm = document.getElementById('loginForm');
+            if (loginForm) {
+                loginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get selected role
+                    const activeRole = document.querySelector('.role-btn.active').getAttribute('data-role');
+                    const username = document.getElementById('username').value;
+                    const password = document.getElementById('password').value;
+                    
+                    // Simple validation for demo purposes
+                    if (username && password) {
+                        // Show loading state
+                        const submitBtn = document.querySelector('.login-submit-btn');
+                        const originalText = submitBtn.innerHTML;
+                        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Logging in...';
+                        submitBtn.disabled = true;
+                        
+                        // Simulate login process
+                        setTimeout(() => {
+                            alert(`Login successful! Welcome ${activeRole}.\n\nIn a full implementation, you would be redirected to the ${activeRole} dashboard.`);
+                            
+                            // Reset button
+                            submitBtn.innerHTML = originalText;
+                            submitBtn.disabled = false;
+                            
+                            // For demo, redirect back to home page
+                            window.location.href = 'index.html';
+                        }, 1500);
+                    } else {
+                        alert('Please enter both username and password.');
+                    }
+                });
+            }
+            
+            // Incognito mode tip
+            const incognitoBtn = document.getElementById('incognitoTip');
+            if (incognitoBtn) {
+                incognitoBtn.addEventListener('click', function() {
+                    alert('To open in incognito/private mode:\n\nChrome: Ctrl+Shift+N (Windows) or Cmd+Shift+N (Mac)\nFirefox: Ctrl+Shift+P (Windows) or Cmd+Shift+P (Mac)\nSafari: Cmd+Shift+N\n\nThis helps protect your privacy by not saving browsing history.');
+                });
+            }
+            
+            // Input focus effects
+            const inputs = document.querySelectorAll('input');
+            inputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.parentElement.classList.add('focused');
+                });
+                
+                input.addEventListener('blur', function() {
+                    if (!this.value) {
+                        this.parentElement.classList.remove('focused');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

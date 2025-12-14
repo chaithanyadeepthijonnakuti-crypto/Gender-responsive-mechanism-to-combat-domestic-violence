@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeHaven - Domestic Violence Support</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;700&family=Open+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+</head>
+<body>
+    <!-- Quick Exit Button (Important Safety Feature) -->
+    <button id="quickExit" class="quick-exit-btn" title="Quick Exit - This will redirect to a neutral website">
+        <i class="fas fa-door-open"></i> Quick Exit
+    </button>
+    
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <div class="logo-icon">🛡️</div>
+                <h1 class="logo-text">Safe<span>Haven</span></h1>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#services" class="nav-link">Support Services</a></li>
+                <li><a href="#legal" class="nav-link">Legal Rights</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="login.html" class="nav-link login-btn">Login</a></li>
+            </ul>
+            
+            <div class="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">You Are Not Alone</h2>
+                <p class="hero-subtitle">A gender-responsive platform offering resources and support for people facing domestic violence</p>
+                <div class="hero-buttons">
+                    <a href="#resources" class="btn-primary">Get Help Now</a>
+                    <a href="#services" class="btn-secondary">Find Support</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Resources Section -->
+        <section id="resources" class="section resources">
+            <div class="section-header">
+                <h2 class="section-title">Resources & Support</h2>
+                <p class="section-subtitle">Access information, guidance, and immediate help</p>
+            </div>
+            
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Emergency Contacts</h3>
+                    <p>Immediate help lines and emergency services available 24/7.</p>
+                    <button class="resource-btn">View Contacts</button>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Counseling Services</h3>
+                    <p>Connect with professional counselors for emotional support and guidance.</p>
+                    <button class="resource-btn">Find a Counselor</button>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Legal Assistance</h3>
+                    <p>Information about your legal rights and how to get legal protection.</p>
+                    <button class="resource-btn">Legal Help</button>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Safe Shelters</h3>
+                    <p>Find safe accommodation and shelters in your area.</p>
+                    <button class="resource-btn">Find Shelters</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- User Roles Section -->
+        <section id="services" class="section user-roles">
+            <div class="section-header">
+                <h2 class="section-title">Platform Access</h2>
+                <p class="section-subtitle">Designed for different user needs with secure access</p>
+            </div>
+            
+            <div class="roles-container">
+                <div class="role-card">
+                    <div class="role-header">
+                        <div class="role-icon victim">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h3>Victim/Survivor</h3>
+                    </div>
+                    <div class="role-content">
+                        <p>Access resources, seek help, and connect with support services securely and confidentially.</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Anonymous help seeking</li>
+                            <li><i class="fas fa-check-circle"></i> Resource database</li>
+                            <li><i class="fas fa-check-circle"></i> Direct counselor connection</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="role-card">
+                    <div class="role-header">
+                        <div class="role-icon counsellor">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3>Counsellor</h3>
+                    </div>
+                    <div class="role-content">
+                        <p>Provide support, guidance, and monitor progress of those seeking help.</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Client management</li>
+                            <li><i class="fas fa-check-circle"></i> Progress tracking</li>
+                            <li><i class="fas fa-check-circle"></i> Secure messaging</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="role-card">
+                    <div class="role-header">
+                        <div class="role-icon legal">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h3>Legal Advisor</h3>
+                    </div>
+                    <div class="role-content">
+                        <p>Offer legal advice, update legal resources, and assist with legal actions.</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Legal resource management</li>
+                            <li><i class="fas fa-check-circle"></i> Case assistance</li>
+                            <li><i class="fas fa-check-circle"></i> Documentation support</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="role-card">
+                    <div class="role-header">
+                        <div class="role-icon admin">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                        <h3>Administrator</h3>
+                    </div>
+                    <div class="role-content">
+                        <p>Manage content, user roles, and ensure data security and platform integrity.</p>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Content management</li>
+                            <li><i class="fas fa-check-circle"></i> User role assignment</li>
+                            <li><i class="fas fa-check-circle"></i> Security monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Legal Rights Section -->
+        <section id="legal" class="section legal-rights">
+            <div class="section-header">
+                <h2 class="section-title">Know Your Legal Rights</h2>
+                <p class="section-subtitle">Understanding your rights is the first step towards protection</p>
+            </div>
+            
+            <div class="legal-content">
+                <div class="legal-info">
+                    <h3><i class="fas fa-scale-balanced"></i> Protection Orders</h3>
+                    <p>Learn about restraining orders and legal protections available to keep you safe from abusers.</p>
+                    
+                    <h3><i class="fas fa-file-contract"></i> Legal Documentation</h3>
+                    <p>Access information on how to document incidents and gather evidence for legal proceedings.</p>
+                    
+                    <h3><i class="fas fa-landmark"></i> Court Procedures</h3>
+                    <p>Understand court processes and what to expect when seeking legal protection.</p>
+                    
+                    <h3><i class="fas fa-child"></i> Child Protection</h3>
+                    <p>Information about legal rights concerning children in domestic violence situations.</p>
+                </div>
+                
+                <div class="legal-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-balance-scale-left"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About/Health Risks Section -->
+        <section id="about" class="section health-risks">
+            <div class="section-header">
+                <h2 class="section-title">Health Risks & Support</h2>
+                <p class="section-subtitle">Addressing the physical and mental health impacts of domestic abuse</p>
+            </div>
+            
+            <div class="health-grid">
+                <div class="health-card">
+                    <h3><i class="fas fa-brain"></i> Mental Health</h3>
+                    <p>Domestic violence can lead to anxiety, depression, PTSD, and other mental health issues. Our platform connects you with mental health professionals.</p>
+                </div>
+                
+                <div class="health-card">
+                    <h3><i class="fas fa-user-injured"></i> Physical Health</h3>
+                    <p>Physical injuries and long-term health problems can result from abuse. We provide resources for medical care and recovery support.</p>
+                </div>
+                
+                <div class="health-card">
+                    <h3><i class="fas fa-venus-mars"></i> Gender Equality</h3>
+                    <p>Our approach ensures equal support for all genders, recognizing that domestic violence affects people regardless of gender identity.</p>
+                </div>
+                
+                <div class="health-card">
+                    <h3><i class="fas fa-shield-alt"></i> Safety Planning</h3>
+                    <p>Create personalized safety plans to protect yourself and your loved ones from further harm.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Emergency Alert -->
+        <div class="emergency-alert">
+            <div class="emergency-content">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p>If you're in immediate danger, please call emergency services at <strong>911</strong> or your local emergency number.</p>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo-container">
+                    <div class="logo-icon">🛡️</div>
+                    <h2 class="logo-text">Safe<span>Haven</span></h2>
+                </div>
+                <p>A gender-responsive platform to combat domestic violence through resources, support, and legal assistance.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#services">Support Services</a></li>
+                    <li><a href="#legal">Legal Rights</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 24/7 Helpline: 1-800-799-7233</li>
+                    <li><i class="fas fa-envelope"></i> help@safehaven.org</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Confidential Location</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Safety Notice</h3>
+                <p>This site uses cookies to enhance user experience. For your safety, please clear your browser history after use if needed.</p>
+                <button id="clearHistory" class="safety-btn">
+                    <i class="fas fa-trash-alt"></i> Clear Browser History
+                </button>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 SafeHaven - Domestic Violence Support Platform. All rights reserved.</p>
+            <p class="confidential">This website is designed with security and confidentiality in mind.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
